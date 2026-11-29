@@ -4,7 +4,7 @@
 
 ### GROUP 06 — DATA INTEGRATION & CDC
 
-*Connecting Databases · Streaming Data · Modern Data Platforms*
+_Connecting Databases · Streaming Data · Modern Data Platforms_
 
 ---
 
@@ -24,6 +24,7 @@ A collection of seven technical demonstrations covering database integration, Ch
 </a>
 
 [Watch Demonstration](https://youtu.be/L5By21rl2cY)
+
 </div>
 
 ---
@@ -38,6 +39,7 @@ A collection of seven technical demonstrations covering database integration, Ch
 </a>
 
 [Watch Demonstration](https://www.youtube.com/watch?v=kyXVX0cc_Xk)
+
 </div>
 
 ---
@@ -52,6 +54,7 @@ A collection of seven technical demonstrations covering database integration, Ch
 </a>
 
 [Watch Demonstration](https://youtu.be/gisZzwYEZbA)
+
 </div>
 
 ---
@@ -66,6 +69,7 @@ A collection of seven technical demonstrations covering database integration, Ch
 </a>
 
 [Watch Demonstration](https://youtu.be/AFgG6Fj_tX4)
+
 </div>
 
 ---
@@ -74,7 +78,7 @@ A collection of seven technical demonstrations covering database integration, Ch
 
 **Cross-Database Integration**
 
-*Video coming soon.*
+_Video coming soon._
 
 ---
 
@@ -90,13 +94,14 @@ A collection of seven technical demonstrations covering database integration, Ch
 </a>
 
 [Watch Demonstration](https://youtu.be/tgDpKLKj6sc)
+
 </div>
 
 ---
 
 ### 07 — PostgreSQL to Data Lakehouse (Databricks Community)
 
-**Cloud-Based Data Platform Integration**
+**Flow 1: Subscribe to Kafka Topics Using a Python Script | End-to-End CDC Pipeline**
 
 <div align="center">
 <a href="https://www.youtube.com/watch?v=6t6Vs3lrkkY">
@@ -106,20 +111,33 @@ A collection of seven technical demonstrations covering database integration, Ch
 </a>
 
 [Watch Demonstration](https://www.youtube.com/watch?v=6t6Vs3lrkkY)
+
 </div>
 
----
+**Flow 2: Kafka Connector in Databricks for Real-Time Data Ingestion**
+
+<div align="center">
+  <a href="https://youtu.be/63NE8JPnE14?si=iJZFlIcd7mi6Ukkb">
+    <img src="https://img.youtube.com/vi/63NE8JPnE14/hqdefault.jpg"
+         width="720"
+         alt="PostgreSQL to Data Lakehouse (Databricks Community)">
+  </a>
+</div>
+
+[Watch Demonstration](https://youtu.be/63NE8JPnE14?si=iJZFlIcd7mi6Ukkb)
+
+## </div>
 
 ## Our Team
 
 **Group 06 Members**
 
-| No. | Member Name |
-|:---:|---|
-| 01 | Chhay Kongkea |
-| 02 | Leang Lyjing |
-| 03 | Chhay Davin |
-| 04 | Soeurt Bomnorng |
+| No. | Member Name     |
+| :-: | --------------- |
+| 01  | Chhay Kongkea   |
+| 02  | Leang Lyjing    |
+| 03  | Chhay Davin     |
+| 04  | Soeurt Bomnorng |
 
 ---
 
@@ -129,10 +147,10 @@ A collection of seven technical demonstrations covering database integration, Ch
 
 **Group 06 — Data Engineering Project**
 
-*Exploring modern database technologies and data integration solutions.*
+_Exploring modern database technologies and data integration solutions._
 
 ---
 
 **Thank you for watching our demonstrations.**
 
-</div>  
+</div>
